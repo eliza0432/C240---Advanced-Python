@@ -1,4 +1,4 @@
-# COMSC240 Final Exam - Data Analysis of Popular Baby Names by State
+# COMSC240 - Data Analysis of Popular Baby Names by State
 
 Complete the **8 functions** in `main.py`. Each question is graded by its own test group
 (Q1 -> T1, Q2 -> T2, ... Q8 -> T8). Full details on Canvas.

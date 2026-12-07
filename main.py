@@ -1,4 +1,4 @@
-"""COMSC240 Final Exam - Data Analysis of Popular Baby Names by State.
+"""COMSC240 Data Analysis of Popular Baby Names by State.
 
 Data source: https://www.ssa.gov/oact/babynames/state/index.html
 The data/ folder already holds the tables for you: the top-100 names for
